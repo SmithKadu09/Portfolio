@@ -309,10 +309,10 @@ export default function Page() {
 
 
 
-          <div className='w-[30vh] h-[30vh] lg:w-[30vh] lg:h-[35vh] border border-gray-700 rounded-2xl p-4 flex flex-col justify-center gap-10 lg:gap-8  items-center'>
+          <div className='w-[30vh] h-[40vh] lg:w-[30vh] lg:h-[35vh] border border-gray-700 rounded-2xl p-4 flex flex-col justify-center gap-10 lg:gap-8  items-center'>
 
             <div className='flex flex-col gap-4 justify-center items-center'>
-              <h1 className='text-2xl'>My Resume</h1>
+              <h1 className='text-xl mt-7   md:text-2xl md:m-2'>My Resume</h1>
               <span className='text-sm text-gray-600'>Last Updated : 25 DEC</span>
               <div className='border lg:w-30 bg-blue-950  border-gray-700 w-20 h-20 rounded-2xl flex items-center justify-center'>
                 <img src="./document.gif" alt="" width={50} height={50} />
@@ -320,7 +320,7 @@ export default function Page() {
             </div>
             <a
               href="./SMITHRESUME.pdf"
-              className="inline-block bg-blue-600 text-center p-2 lg:w-40 lg:h-30 lg:p-2 rounded-lg font-semi hover:scale-105 transition"
+              className="inline-block bg-blue-600 w-40 h-10 text-center p-2 lg:w-40 lg:h-30 lg:p-2 rounded-lg font-semi hover:scale-105 transition"
             >
               Download Resume
             </a>
